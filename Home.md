@@ -16,4 +16,4 @@ System Parameters
 - [Threads](https://github.com/JaimeGensler/thyseus/wiki/Threads)
 
 Advanced Patterns
-[Custom System Parameters](https://github.com/PedroClerici/thyseus/wiki/Custom-System-Parameters)
+- [Custom System Parameters](https://github.com/PedroClerici/thyseus/wiki/Custom-System-Parameters)
